@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gsailing19/veilbundle-mcp",
+  "title": "VeilBundle Offline Redaction & Metadata Inspector",
+  "description": "Offline 16-layer secret/PII log & HAR pseudonymizer and image EXIF/GPS zero-tag inspector.",
+  "websiteUrl": "https://github.com/gsailing19/veilbundle-mcp",
+  "repository": {
+    "url": "https://github.com/gsailing19/veilbundle-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "veilbundle-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "veilbundle-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.gsailing19/veilbundle-mcp",
+  "description": "Offline 16-layer secret/PII log & HAR pseudonymizer and image EXIF/GPS zero-tag inspector with stdio MCP server.",
+  "license": "MIT",
+  "author": "Pareto Arc <hello@paretoarc.com>",
+  "homepage": "https://github.com/gsailing19/veilbundle-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gsailing19/veilbundle-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gsailing19/veilbundle-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "bin": {
+    "veilbundle-mcp": "./bin/veilbundle-mcp.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/veilbundle-mcp.js",
+    "server.json",
+    "SKILL.md",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "redaction",
+    "pseudonymization",
+    "pii",
+    "secrets",
+    "har",
+    "sarif",
+    "exif",
+    "gps",
+    "pdf-audit",
+    "offline"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "dependencies": {}
+}
